@@ -13,7 +13,7 @@ imageio-ffmpeg>=0.5
 
 # Online English narration
 soundfile>=0.12
-gTTS>=2.5
+gTTS>=2.5.4
 
 # Tests
 pytest>=8
